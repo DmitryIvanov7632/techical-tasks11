@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SPARTSPRO</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+    <header class="header">
+        <div class="container header__container">
+            <img src="./img/logo.svg" alt="SPARTSPRO" class="header__logo" />
+            <nav class="header__nav" id="header-nav">
+                <ul class="header-list" id="header-burger-list">
+                    <li class="header-list__item">
+                        <a href="#" class="header-list__link">
+                            Главная
+                        </a>
+                    </li>
+                    <li class="header-list__item">
+                        <a href="#" class="header-list__link">
+                            Каталог
+                        </a>
+                    </li>
+                    <li class="header-list__item">
+                        <a href="#about" class="header-list__link">
+                            О компании
+                        </a>
+                    </li>
+                    <li class="header-list__item">
+                        <a href="#" class="header-list__link">
+                            Оплата и доставка
+                        </a>
+                    </li>
+                    <li class="header-list__item">
+                        <a href="#" class="header-list__link">
+                            Контакты
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+            <button class="header__burger" id="header-burger-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+    <main class="main">
+        <section class="equipment">
+            <div class="container equipment__container">
+                <h2 class="equipment__title __section_title">
+                    Рекомендуемое оборудование
+                </h2>
+                <ul class="equipment-list" id="equipment-list">
+                    <!-- js -->
+                </ul>
+                <a href="#" class="equipment__btn __section_btn">
+                    Перейти в каталог
+                </a>
+            </div>
+        </section>
+        <section class="about">
+            <div class="container about__container">
+                <h2 class="about__title __section_title">
+                    О компании
+                </h2>
+                <div class="about__content">
+                    <div class="about__gallery">
+                        <img class="about__image" src="./img/about-1.png" alt="#">
+                        <div class="about__images">
+                            <img class="about__image" src="./img/about-2.png" alt="#">
+                            <img class="about__image" src="./img/about-3.png" alt="#">
+                        </div>
+                    </div>
+                    <div class="about__text">
+                        <p class="about__text_top">
+                            Компания «SPARTSPRO» специализируется на поставках лифтового оборудования, комплектующих и
+                            запчастей
+                            для
+                            лифтов и эскалаторов ведущих мировых и российских производителей.
+                        </p>
+                        <ul class="about-list">
+                            <li class="about-list__item">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <rect width="24" height="24" rx="12" fill="#ee753e" />
+                                    <path d="M6 11.7647L10.1538 16L18 8" stroke="white" stroke-width="2"
+                                        stroke-linecap="round" />>
+                                </svg>
+                                Гарантия качества – работаем только с проверенными производителями.
+                            </li>
+                            <li class="about-list__item">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <rect width="24" height="24" rx="12" fill="#ee753e" />
+                                    <path d="M6 11.7647L10.1538 16L18 8" stroke="white" stroke-width="2"
+                                        stroke-linecap="round" />
+                                </svg>
+                                Собственный склад – более 30 000 наименований в наличии для оперативных отгрузок.
+                            </li>
+                            <li class="about-list__item">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <rect width="24" height="24" rx="12" fill="#ee753e" />
+                                    <path d="M6 11.7647L10.1538 16L18 8" stroke="white" stroke-width="2"
+                                        stroke-linecap="round" />
+                                </svg>
+                                Соблюдение сроков – приоритет компании: быстрая обработка заказов и доставка
+                                без задержек.
+                            </li>
+                        </ul>
+                        <p class="about__text_bottom">
+                            Мы обеспечиваем бесперебойные поставки для ваших проектов. Оставьте заявку – и получите
+                            коммерческое
+                            предложение в кратчайшие сроки!
+                        </p>
+                        <a href="#" class="equipment__btn __section_btn">
+                            Подробнее
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script type="module" src="./main.js"></script>
+</body>
+
+</html>
